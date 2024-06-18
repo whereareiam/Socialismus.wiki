@@ -1,5 +1,5 @@
-## Getting started
+# Getting started
 1. Home
 
-## Config explanation
+# Config explanation
 1. settings.json
