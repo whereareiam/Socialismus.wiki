@@ -1,6 +1,6 @@
 Welcome to the configuration section of our plugin’s wiki page. This part of the documentation is designed to help you understand the various settings and options available in our plugin, ensuring you can tailor it to your specific needs.
 
-## settings config
+## settings.json
 ### level
 The level option in the settings configuration is an integer value that sets the logging level for the plugin. This determines the verbosity of the log output. The levels are defined as follows:
 
@@ -22,4 +22,4 @@ The serializer option defines the method used to serialize and deserialize the c
 
 ***
 
-## messages config
+## messages.json
