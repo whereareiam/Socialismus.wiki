@@ -1,0 +1,1 @@
+Welcome to the configuration section of our plugin’s wiki page. This part of the documentation is designed to help you understand the various settings and options available in our plugin, ensuring you can tailor it to your specific needs.
