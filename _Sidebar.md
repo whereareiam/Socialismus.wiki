@@ -3,6 +3,9 @@
 2. [Installation](https://github.com/whereareiam/Socialismus/wiki/Installation)
 3. [Placeholders](https://github.com/whereareiam/Socialismus/wiki/Placeholders)
 
+# Logic explanation
+1. [Chat search](https://github.com/whereareiam/Socialismus/wiki/Logic-Explanation:-Chat-search)
+
 # Config explanation
 1. [settings.json](https://github.com/whereareiam/Socialismus/wiki/Configuration-Explanation:-settings)
 
