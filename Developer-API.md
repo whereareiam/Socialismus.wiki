@@ -67,10 +67,10 @@ The Socialismus API offers a wide range of features for plugin and module develo
    - Use the pipeline system to inject your own tasks into Socialismus logic.  
    - For example, you can override the default chat handling and implement your own logic.
 
-### ⚡ Advanced Command Framework
-- Build powerful commands effortlessly with Socialismus' streamlined command system.  
-- Built on top of the **Cloud Framework**, enhanced with Socialismus utilities for easier development.
-- Write cleaner code with less boilerplate while maintaining flexibility and control.
+3. **⚡ Advanced Command Framework:**
+   - Build powerful commands effortlessly with Socialismus' streamlined command system.  
+   - Built on top of the **Cloud Framework**, enhanced with Socialismus utilities for easier development.
+   - Write cleaner code with less boilerplate while maintaining flexibility and control.
 
 4. **🪄 Module Loading & Handling:**  
    - Easily create and manage custom modules.  
