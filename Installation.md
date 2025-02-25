@@ -1,4 +1,3 @@
-# 🚀 Installation Guide
 Welcome to the installation guide for Socialismus! Whether you're running a Paper, Spigot, or Velocity server, this guide will walk you through the process of getting Socialismus up and running smoothly. 🌟
 
 ## ⚙️ Plugin Versions
