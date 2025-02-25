@@ -61,15 +61,16 @@ The Socialismus API offers a wide range of features for plugin and module develo
 
 1. **🎈 Events:**  
    - Listen to and handle custom Socialismus events.  
-   - Modify chat messages, friend requests, and other social interactions.
+   - Modify chat messages, module handling and other stuff.
 
-2. **⚙️ Workers & Pipelines:**  
-   - Use the pipeline system to inject your own tasks into Socialismus workers.  
+2. **⚙️ Workers (Pipelines):**  
+   - Use the pipeline system to inject your own tasks into Socialismus logic.  
    - For example, you can override the default chat handling and implement your own logic.
 
-3. **⚡ Command Base:**  
-   - Quickly create commands using Socialismus' streamlined command framework.  
-   - Simplifies argument handling and permission checks.
+### ⚡ Advanced Command Framework
+- Build powerful commands effortlessly with Socialismus' streamlined command system.  
+- Built on top of the **Cloud Framework**, enhanced with Socialismus utilities for easier development.
+- Write cleaner code with less boilerplate while maintaining flexibility and control.
 
 4. **🪄 Module Loading & Handling:**  
    - Easily create and manage custom modules.  
@@ -95,5 +96,4 @@ If you'd like to create a custom module for Socialismus, we've made it easy with
 
 ---
 
-💡 *Need help or want to share your creation? Join our community on Discord or Telegram!*  
-🚀 *Happy coding!*
+For further assistance, feel free to reach out via [Telegram](https://whereareiam.t.me) or [Discord](https://discord.com/users/296977103742697474).
